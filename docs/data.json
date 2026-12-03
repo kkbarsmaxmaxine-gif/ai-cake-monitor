@@ -1,343 +1,343 @@
 {
-  "date": "20261202",
-  "benchmark_chg": 0.24,
-  "nasdaq_chg": -0.22,
-  "vix_level": 18.39,
-  "vix_chg": -4.52,
+  "date": "20261203",
+  "benchmark_chg": 0.06,
+  "nasdaq_chg": 0.34,
+  "vix_level": 18.46,
+  "vix_chg": 0.44,
   "layers": [
-    {
-      "layer_id": "energy",
-      "label": "⚡ Energy / Power Generation",
-      "cake_layer": 1,
-      "avg_change": 2.22,
-      "avg_vol_ratio": 0.42,
-      "best_ticker": "CEG",
-      "best_pct": 3.2,
-      "worst_ticker": "NRG Energy",
-      "worst_pct": 1.17,
-      "top_stocks": [
-        {
-          "ticker": "CEG",
-          "display_name": "CEG",
-          "change_pct": 3.2
-        },
-        {
-          "ticker": "VST",
-          "display_name": "VST",
-          "change_pct": 2.8
-        },
-        {
-          "ticker": "NEE",
-          "display_name": "NEE",
-          "change_pct": 2.46
-        }
-      ],
-      "buzz_total": 108,
-      "buzz_top": "NEE"
-    },
-    {
-      "layer_id": "power_grid",
-      "label": "🔌 Power Grid / Infra",
-      "cake_layer": 1,
-      "avg_change": 1.26,
-      "avg_vol_ratio": 0.36,
-      "best_ticker": "Quanta Services",
-      "best_pct": 4.48,
-      "worst_ticker": "Vertiv",
-      "worst_pct": -0.99,
-      "top_stocks": [
-        {
-          "ticker": "PWR",
-          "display_name": "Quanta Services",
-          "change_pct": 4.48
-        },
-        {
-          "ticker": "EME",
-          "display_name": "EMCOR",
-          "change_pct": 2.36
-        },
-        {
-          "ticker": "ETN",
-          "display_name": "Eaton",
-          "change_pct": 0.49
-        }
-      ],
-      "buzz_total": 1756,
-      "buzz_top": "EMCOR"
-    },
-    {
-      "layer_id": "infra_cpo",
-      "label": "🔌 Networking / CPO",
-      "cake_layer": 3,
-      "avg_change": 0.22,
-      "avg_vol_ratio": 0.55,
-      "best_ticker": "LITE",
-      "best_pct": 1.51,
-      "worst_ticker": "COHR",
-      "worst_pct": -1.93,
-      "top_stocks": [
-        {
-          "ticker": "LITE",
-          "display_name": "LITE",
-          "change_pct": 1.51
-        },
-        {
-          "ticker": "ANET",
-          "display_name": "ANET",
-          "change_pct": 1.46
-        },
-        {
-          "ticker": "MRVL",
-          "display_name": "MRVL",
-          "change_pct": 0.07
-        }
-      ],
-      "buzz_total": 279,
-      "buzz_top": "Ciena"
-    },
-    {
-      "layer_id": "application_robotics",
-      "label": "🦾 Industrial Robotics",
-      "cake_layer": 5,
-      "avg_change": 0.12,
-      "avg_vol_ratio": 0.16,
-      "best_ticker": "ABB",
-      "best_pct": 0.83,
-      "worst_ticker": "Rockwell",
-      "worst_pct": -0.71,
-      "top_stocks": [
-        {
-          "ticker": "ABBNY",
-          "display_name": "ABB",
-          "change_pct": 0.83
-        },
-        {
-          "ticker": "YASKY",
-          "display_name": "Yaskawa",
-          "change_pct": 0.41
-        },
-        {
-          "ticker": "TSLA",
-          "display_name": "TSLA",
-          "change_pct": 0.14
-        }
-      ],
-      "buzz_total": 396,
-      "buzz_top": "Rockwell"
-    },
     {
       "layer_id": "chip_memory",
       "label": "💾 HBM / Memory",
       "cake_layer": 2,
-      "avg_change": -0.03,
-      "avg_vol_ratio": 0.66,
-      "best_ticker": "SKHynix",
-      "best_pct": 1.86,
-      "worst_ticker": "Lam Research",
-      "worst_pct": -2.38,
+      "avg_change": 4.03,
+      "avg_vol_ratio": 0.79,
+      "best_ticker": "Lam Research",
+      "best_pct": 5.94,
+      "worst_ticker": "Western Digital",
+      "worst_pct": 2.04,
       "top_stocks": [
         {
-          "ticker": "000660.KS",
-          "display_name": "SKHynix",
-          "change_pct": 1.86
-        },
-        {
-          "ticker": "005930.KS",
-          "display_name": "Samsung",
-          "change_pct": 0.78
+          "ticker": "LRCX",
+          "display_name": "Lam Research",
+          "change_pct": 5.94
         },
         {
           "ticker": "MU",
           "display_name": "MU",
-          "change_pct": 0.2
+          "change_pct": 5.78
+        },
+        {
+          "ticker": "000660.KS",
+          "display_name": "SKHynix",
+          "change_pct": 3.56
         }
       ],
-      "buzz_total": 729,
+      "buzz_total": 791,
       "buzz_top": "MU"
-    },
-    {
-      "layer_id": "model_software",
-      "label": "🤖 Model / Software",
-      "cake_layer": 4,
-      "avg_change": -0.27,
-      "avg_vol_ratio": 0.4,
-      "best_ticker": "PLTR",
-      "best_pct": 1.25,
-      "worst_ticker": "CRM",
-      "worst_pct": -1.0,
-      "top_stocks": [
-        {
-          "ticker": "PLTR",
-          "display_name": "PLTR",
-          "change_pct": 1.25
-        },
-        {
-          "ticker": "MSFT",
-          "display_name": "MSFT",
-          "change_pct": -0.2
-        },
-        {
-          "ticker": "META",
-          "display_name": "META",
-          "change_pct": -0.41
-        }
-      ],
-      "buzz_total": 971,
-      "buzz_top": "NOW"
-    },
-    {
-      "layer_id": "consumer",
-      "label": "📱 Consumer Electronics",
-      "cake_layer": 5,
-      "avg_change": -0.44,
-      "avg_vol_ratio": 0.42,
-      "best_ticker": "Shopify",
-      "best_pct": 1.14,
-      "worst_ticker": "Alphabet",
-      "worst_pct": -2.15,
-      "top_stocks": [
-        {
-          "ticker": "SHOP",
-          "display_name": "Shopify",
-          "change_pct": 1.14
-        },
-        {
-          "ticker": "AAPL",
-          "display_name": "AAPL",
-          "change_pct": 0.03
-        },
-        {
-          "ticker": "AMZN",
-          "display_name": "AMZN",
-          "change_pct": -0.24
-        }
-      ],
-      "buzz_total": 279,
-      "buzz_top": "Alphabet"
-    },
-    {
-      "layer_id": "humanoid_robotics",
-      "label": "🤖 Humanoid / AI Robots",
-      "cake_layer": 5,
-      "avg_change": -0.77,
-      "avg_vol_ratio": 0.41,
-      "best_ticker": "Honeywell",
-      "best_pct": 0.3,
-      "worst_ticker": "UiPath",
-      "worst_pct": -2.69,
-      "top_stocks": [
-        {
-          "ticker": "HON",
-          "display_name": "Honeywell",
-          "change_pct": 0.3
-        },
-        {
-          "ticker": "ISRG",
-          "display_name": "Intuitive Surgical",
-          "change_pct": -0.1
-        },
-        {
-          "ticker": "EMR",
-          "display_name": "Emerson",
-          "change_pct": -0.17
-        }
-      ],
-      "buzz_total": 8107,
-      "buzz_top": "Teradyne"
-    },
-    {
-      "layer_id": "chip_core",
-      "label": "🧠 GPU / ASIC",
-      "cake_layer": 2,
-      "avg_change": -0.83,
-      "avg_vol_ratio": 0.38,
-      "best_ticker": "AVGO",
-      "best_pct": 0.2,
-      "worst_ticker": "NVDA",
-      "worst_pct": -2.62,
-      "top_stocks": [
-        {
-          "ticker": "AVGO",
-          "display_name": "AVGO",
-          "change_pct": 0.2
-        },
-        {
-          "ticker": "AMD",
-          "display_name": "AMD",
-          "change_pct": 0.13
-        },
-        {
-          "ticker": "ASML",
-          "display_name": "ASML",
-          "change_pct": -0.81
-        }
-      ],
-      "buzz_total": 87,
-      "buzz_top": "AMD"
-    },
-    {
-      "layer_id": "satellite",
-      "label": "🛰️ Satellite / LEO",
-      "cake_layer": 5,
-      "avg_change": -0.83,
-      "avg_vol_ratio": 0.36,
-      "best_ticker": "Rocket Lab",
-      "best_pct": 0.69,
-      "worst_ticker": "Viasat",
-      "worst_pct": -3.36,
-      "top_stocks": [
-        {
-          "ticker": "RKLB",
-          "display_name": "Rocket Lab",
-          "change_pct": 0.69
-        },
-        {
-          "ticker": "ASTS",
-          "display_name": "AST SpaceMobile",
-          "change_pct": 0.61
-        },
-        {
-          "ticker": "GSAT",
-          "display_name": "Globalstar",
-          "change_pct": -0.47
-        }
-      ],
-      "buzz_total": 53,
-      "buzz_top": "AST SpaceMobile"
     },
     {
       "layer_id": "chip_cpu",
       "label": "🔲 CPU / SoC",
       "cake_layer": 2,
-      "avg_change": -2.08,
-      "avg_vol_ratio": 0.35,
-      "best_ticker": "QCOM",
-      "best_pct": -1.3,
-      "worst_ticker": "Microchip",
-      "worst_pct": -2.93,
+      "avg_change": 3.78,
+      "avg_vol_ratio": 1.0,
+      "best_ticker": "Microchip",
+      "best_pct": 8.09,
+      "worst_ticker": "QCOM",
+      "worst_pct": 1.46,
       "top_stocks": [
         {
-          "ticker": "QCOM",
-          "display_name": "QCOM",
-          "change_pct": -1.3
-        },
-        {
-          "ticker": "ARM",
-          "display_name": "ARM",
-          "change_pct": -2.01
+          "ticker": "MCHP",
+          "display_name": "Microchip",
+          "change_pct": 8.09
         },
         {
           "ticker": "INTC",
           "display_name": "INTC",
-          "change_pct": -2.09
+          "change_pct": 4.23
+        },
+        {
+          "ticker": "ARM",
+          "display_name": "ARM",
+          "change_pct": 3.34
         }
       ],
-      "buzz_total": 108,
+      "buzz_total": 184,
       "buzz_top": "ARM"
+    },
+    {
+      "layer_id": "infra_cpo",
+      "label": "🔌 Networking / CPO",
+      "cake_layer": 3,
+      "avg_change": 3.49,
+      "avg_vol_ratio": 0.91,
+      "best_ticker": "MRVL",
+      "best_pct": 4.89,
+      "worst_ticker": "ANET",
+      "worst_pct": 1.14,
+      "top_stocks": [
+        {
+          "ticker": "MRVL",
+          "display_name": "MRVL",
+          "change_pct": 4.89
+        },
+        {
+          "ticker": "LITE",
+          "display_name": "LITE",
+          "change_pct": 4.31
+        },
+        {
+          "ticker": "COHR",
+          "display_name": "COHR",
+          "change_pct": 3.61
+        }
+      ],
+      "buzz_total": 292,
+      "buzz_top": "Ciena"
+    },
+    {
+      "layer_id": "chip_core",
+      "label": "🧠 GPU / ASIC",
+      "cake_layer": 2,
+      "avg_change": 2.65,
+      "avg_vol_ratio": 0.85,
+      "best_ticker": "AMD",
+      "best_pct": 7.14,
+      "worst_ticker": "NVDA",
+      "worst_pct": -0.76,
+      "top_stocks": [
+        {
+          "ticker": "AMD",
+          "display_name": "AMD",
+          "change_pct": 7.14
+        },
+        {
+          "ticker": "ASML",
+          "display_name": "ASML",
+          "change_pct": 4.33
+        },
+        {
+          "ticker": "TSM",
+          "display_name": "TSM",
+          "change_pct": 1.47
+        }
+      ],
+      "buzz_total": 95,
+      "buzz_top": "AMD"
+    },
+    {
+      "layer_id": "application_robotics",
+      "label": "🦾 Industrial Robotics",
+      "cake_layer": 5,
+      "avg_change": 1.98,
+      "avg_vol_ratio": 0.32,
+      "best_ticker": "Yaskawa",
+      "best_pct": 4.09,
+      "worst_ticker": "TSLA",
+      "worst_pct": 0.04,
+      "top_stocks": [
+        {
+          "ticker": "YASKY",
+          "display_name": "Yaskawa",
+          "change_pct": 4.09
+        },
+        {
+          "ticker": "FANUY",
+          "display_name": "FANUC",
+          "change_pct": 2.69
+        },
+        {
+          "ticker": "ROK",
+          "display_name": "Rockwell",
+          "change_pct": 1.59
+        }
+      ],
+      "buzz_total": 406,
+      "buzz_top": "Rockwell"
+    },
+    {
+      "layer_id": "satellite",
+      "label": "🛰️ Satellite / LEO",
+      "cake_layer": 5,
+      "avg_change": 1.05,
+      "avg_vol_ratio": 0.85,
+      "best_ticker": "Rocket Lab",
+      "best_pct": 2.68,
+      "worst_ticker": "Globalstar",
+      "worst_pct": -0.54,
+      "top_stocks": [
+        {
+          "ticker": "RKLB",
+          "display_name": "Rocket Lab",
+          "change_pct": 2.68
+        },
+        {
+          "ticker": "VSAT",
+          "display_name": "Viasat",
+          "change_pct": 2.52
+        },
+        {
+          "ticker": "ASTS",
+          "display_name": "AST SpaceMobile",
+          "change_pct": 0.86
+        }
+      ],
+      "buzz_total": 44,
+      "buzz_top": "AST SpaceMobile"
+    },
+    {
+      "layer_id": "power_grid",
+      "label": "🔌 Power Grid / Infra",
+      "cake_layer": 1,
+      "avg_change": 0.91,
+      "avg_vol_ratio": 0.87,
+      "best_ticker": "Hubbell",
+      "best_pct": 1.38,
+      "worst_ticker": "Quanta Services",
+      "worst_pct": 0.08,
+      "top_stocks": [
+        {
+          "ticker": "HUBB",
+          "display_name": "Hubbell",
+          "change_pct": 1.38
+        },
+        {
+          "ticker": "VRT",
+          "display_name": "Vertiv",
+          "change_pct": 1.27
+        },
+        {
+          "ticker": "ETN",
+          "display_name": "Eaton",
+          "change_pct": 1.11
+        }
+      ],
+      "buzz_total": 1759,
+      "buzz_top": "EMCOR"
+    },
+    {
+      "layer_id": "energy",
+      "label": "⚡ Energy / Power Generation",
+      "cake_layer": 1,
+      "avg_change": 0.87,
+      "avg_vol_ratio": 0.92,
+      "best_ticker": "GE Vernova",
+      "best_pct": 2.7,
+      "worst_ticker": "VST",
+      "worst_pct": -0.31,
+      "top_stocks": [
+        {
+          "ticker": "GEV",
+          "display_name": "GE Vernova",
+          "change_pct": 2.7
+        },
+        {
+          "ticker": "NRG",
+          "display_name": "NRG Energy",
+          "change_pct": 1.1
+        },
+        {
+          "ticker": "CEG",
+          "display_name": "CEG",
+          "change_pct": 0.9
+        }
+      ],
+      "buzz_total": 99,
+      "buzz_top": "NEE"
+    },
+    {
+      "layer_id": "humanoid_robotics",
+      "label": "🤖 Humanoid / AI Robots",
+      "cake_layer": 5,
+      "avg_change": 0.55,
+      "avg_vol_ratio": 1.14,
+      "best_ticker": "Teradyne",
+      "best_pct": 5.78,
+      "worst_ticker": "UiPath",
+      "worst_pct": -4.12,
+      "top_stocks": [
+        {
+          "ticker": "TER",
+          "display_name": "Teradyne",
+          "change_pct": 5.78
+        },
+        {
+          "ticker": "EMR",
+          "display_name": "Emerson",
+          "change_pct": 1.01
+        },
+        {
+          "ticker": "HON",
+          "display_name": "Honeywell",
+          "change_pct": 0.44
+        }
+      ],
+      "buzz_total": 7969,
+      "buzz_top": "Teradyne"
+    },
+    {
+      "layer_id": "consumer",
+      "label": "📱 Consumer Electronics",
+      "cake_layer": 5,
+      "avg_change": -0.88,
+      "avg_vol_ratio": 0.75,
+      "best_ticker": "Alphabet",
+      "best_pct": 0.03,
+      "worst_ticker": "AMZN",
+      "worst_pct": -1.41,
+      "top_stocks": [
+        {
+          "ticker": "GOOGL",
+          "display_name": "Alphabet",
+          "change_pct": 0.03
+        },
+        {
+          "ticker": "NFLX",
+          "display_name": "Netflix",
+          "change_pct": -0.7
+        },
+        {
+          "ticker": "SHOP",
+          "display_name": "Shopify",
+          "change_pct": -1.15
+        }
+      ],
+      "buzz_total": 267,
+      "buzz_top": "Alphabet"
+    },
+    {
+      "layer_id": "model_software",
+      "label": "🤖 Model / Software",
+      "cake_layer": 4,
+      "avg_change": -2.7,
+      "avg_vol_ratio": 1.36,
+      "best_ticker": "PLTR",
+      "best_pct": -1.13,
+      "worst_ticker": "CRM",
+      "worst_pct": -4.93,
+      "top_stocks": [
+        {
+          "ticker": "PLTR",
+          "display_name": "PLTR",
+          "change_pct": -1.13
+        },
+        {
+          "ticker": "MSFT",
+          "display_name": "MSFT",
+          "change_pct": -1.98
+        },
+        {
+          "ticker": "NOW",
+          "display_name": "NOW",
+          "change_pct": -2.54
+        }
+      ],
+      "buzz_total": 967,
+      "buzz_top": "NOW"
     }
   ],
   "social_buzz": {
-    "updated_at": "2026-12-02T18:19:19.838093Z",
+    "updated_at": "2026-12-03T22:10:25.862775Z",
     "sources": [
       "news"
     ],
@@ -370,9 +370,9 @@
         "display_name": "NEE",
         "reddit": 0,
         "youtube": 0,
-        "news": 76,
-        "total": 76,
-        "score": 152
+        "news": 67,
+        "total": 67,
+        "score": 134
       },
       "NRG": {
         "display_name": "NRG Energy",
@@ -394,9 +394,9 @@
         "display_name": "Hubbell",
         "reddit": 0,
         "youtube": 0,
-        "news": 7,
-        "total": 7,
-        "score": 14
+        "news": 0,
+        "total": 0,
+        "score": 0
       },
       "VRT": {
         "display_name": "Vertiv",
@@ -418,9 +418,9 @@
         "display_name": "EMCOR",
         "reddit": 0,
         "youtube": 0,
-        "news": 1681,
-        "total": 1681,
-        "score": 3362
+        "news": 1691,
+        "total": 1691,
+        "score": 3382
       },
       "NVDA": {
         "display_name": "NVDA",
@@ -434,9 +434,9 @@
         "display_name": "TSM",
         "reddit": 0,
         "youtube": 0,
-        "news": 20,
-        "total": 20,
-        "score": 40
+        "news": 27,
+        "total": 27,
+        "score": 54
       },
       "AVGO": {
         "display_name": "AVGO",
@@ -458,17 +458,17 @@
         "display_name": "AMD",
         "reddit": 0,
         "youtube": 0,
-        "news": 57,
-        "total": 57,
-        "score": 114
+        "news": 58,
+        "total": 58,
+        "score": 116
       },
       "MU": {
         "display_name": "MU",
         "reddit": 0,
         "youtube": 0,
-        "news": 700,
-        "total": 700,
-        "score": 1400
+        "news": 762,
+        "total": 762,
+        "score": 1524
       },
       "000660.KS": {
         "display_name": "SKHynix",
@@ -506,9 +506,9 @@
         "display_name": "ARM",
         "reddit": 0,
         "youtube": 0,
-        "news": 96,
-        "total": 96,
-        "score": 192
+        "news": 147,
+        "total": 147,
+        "score": 294
       },
       "INTC": {
         "display_name": "INTC",
@@ -530,9 +530,9 @@
         "display_name": "MediaTek",
         "reddit": 0,
         "youtube": 0,
-        "news": 4,
-        "total": 4,
-        "score": 8
+        "news": 29,
+        "total": 29,
+        "score": 58
       },
       "MCHP": {
         "display_name": "Microchip",
@@ -562,9 +562,9 @@
         "display_name": "LITE",
         "reddit": 0,
         "youtube": 0,
-        "news": 128,
-        "total": 128,
-        "score": 256
+        "news": 144,
+        "total": 144,
+        "score": 288
       },
       "COHR": {
         "display_name": "COHR",
@@ -578,17 +578,17 @@
         "display_name": "Ciena",
         "reddit": 0,
         "youtube": 0,
-        "news": 151,
-        "total": 151,
-        "score": 302
+        "news": 148,
+        "total": 148,
+        "score": 296
       },
       "NOW": {
         "display_name": "NOW",
         "reddit": 0,
         "youtube": 0,
-        "news": 789,
-        "total": 789,
-        "score": 1578
+        "news": 785,
+        "total": 785,
+        "score": 1570
       },
       "PLTR": {
         "display_name": "PLTR",
@@ -642,17 +642,17 @@
         "display_name": "ABB",
         "reddit": 0,
         "youtube": 0,
-        "news": 22,
-        "total": 22,
-        "score": 44
+        "news": 31,
+        "total": 31,
+        "score": 62
       },
       "ROK": {
         "display_name": "Rockwell",
         "reddit": 0,
         "youtube": 0,
-        "news": 374,
-        "total": 374,
-        "score": 748
+        "news": 375,
+        "total": 375,
+        "score": 750
       },
       "TSLA": {
         "display_name": "TSLA",
@@ -674,17 +674,17 @@
         "display_name": "UiPath",
         "reddit": 0,
         "youtube": 0,
-        "news": 1180,
-        "total": 1180,
-        "score": 2360
+        "news": 1187,
+        "total": 1187,
+        "score": 2374
       },
       "HON": {
         "display_name": "Honeywell",
         "reddit": 0,
         "youtube": 0,
-        "news": 220,
-        "total": 220,
-        "score": 440
+        "news": 237,
+        "total": 237,
+        "score": 474
       },
       "EMR": {
         "display_name": "Emerson",
@@ -698,25 +698,25 @@
         "display_name": "Teradyne",
         "reddit": 0,
         "youtube": 0,
-        "news": 6706,
-        "total": 6706,
-        "score": 13412
+        "news": 6544,
+        "total": 6544,
+        "score": 13088
       },
       "ASTS": {
         "display_name": "AST SpaceMobile",
         "reddit": 0,
         "youtube": 0,
-        "news": 46,
-        "total": 46,
-        "score": 92
+        "news": 44,
+        "total": 44,
+        "score": 88
       },
       "RKLB": {
         "display_name": "Rocket Lab",
         "reddit": 0,
         "youtube": 0,
-        "news": 7,
-        "total": 7,
-        "score": 14
+        "news": 0,
+        "total": 0,
+        "score": 0
       },
       "LUNR": {
         "display_name": "Intuitive Machines",
@@ -770,83 +770,83 @@
         "display_name": "Netflix",
         "reddit": 0,
         "youtube": 0,
-        "news": 19,
-        "total": 19,
-        "score": 38
+        "news": 11,
+        "total": 11,
+        "score": 22
       },
       "SHOP": {
         "display_name": "Shopify",
         "reddit": 0,
         "youtube": 0,
-        "news": 19,
-        "total": 19,
-        "score": 38
+        "news": 15,
+        "total": 15,
+        "score": 30
       }
     },
     "by_layer": {
       "energy": {
-        "total": 108,
-        "score": 216,
+        "total": 99,
+        "score": 198,
         "top_ticker": "NEE",
-        "top_score": 152
+        "top_score": 134
       },
       "power_grid": {
-        "total": 1756,
-        "score": 3512,
+        "total": 1759,
+        "score": 3518,
         "top_ticker": "EMCOR",
-        "top_score": 3362
+        "top_score": 3382
       },
       "chip_core": {
-        "total": 87,
-        "score": 174,
+        "total": 95,
+        "score": 190,
         "top_ticker": "AMD",
-        "top_score": 114
+        "top_score": 116
       },
       "chip_memory": {
-        "total": 729,
-        "score": 1458,
+        "total": 791,
+        "score": 1582,
         "top_ticker": "MU",
-        "top_score": 1400
+        "top_score": 1524
       },
       "chip_cpu": {
-        "total": 108,
-        "score": 216,
+        "total": 184,
+        "score": 368,
         "top_ticker": "ARM",
-        "top_score": 192
+        "top_score": 294
       },
       "infra_cpo": {
-        "total": 279,
-        "score": 558,
+        "total": 292,
+        "score": 584,
         "top_ticker": "Ciena",
-        "top_score": 302
+        "top_score": 296
       },
       "model_software": {
-        "total": 971,
-        "score": 1942,
+        "total": 967,
+        "score": 1934,
         "top_ticker": "NOW",
-        "top_score": 1578
+        "top_score": 1570
       },
       "application_robotics": {
-        "total": 396,
-        "score": 792,
+        "total": 406,
+        "score": 812,
         "top_ticker": "Rockwell",
-        "top_score": 748
+        "top_score": 750
       },
       "humanoid_robotics": {
-        "total": 8107,
-        "score": 16214,
+        "total": 7969,
+        "score": 15938,
         "top_ticker": "Teradyne",
-        "top_score": 13412
+        "top_score": 13088
       },
       "satellite": {
-        "total": 53,
-        "score": 106,
+        "total": 44,
+        "score": 88,
         "top_ticker": "AST SpaceMobile",
-        "top_score": 92
+        "top_score": 88
       },
       "consumer": {
-        "total": 279,
-        "score": 558,
+        "total": 267,
+        "score": 534,
         "top_ticker": "Alphabet",
         "top_score": 482
       }
@@ -857,52 +857,59 @@
         "display_name": "Teradyne",
         "reddit": 0,
         "youtube": 0,
-        "news": 6706,
-        "total": 6706,
-        "score": 13412
+        "news": 6544,
+        "total": 6544,
+        "score": 13088
       },
       {
         "ticker": "EME",
         "display_name": "EMCOR",
         "reddit": 0,
         "youtube": 0,
-        "news": 1681,
-        "total": 1681,
-        "score": 3362
+        "news": 1691,
+        "total": 1691,
+        "score": 3382
       },
       {
         "ticker": "PATH",
         "display_name": "UiPath",
         "reddit": 0,
         "youtube": 0,
-        "news": 1180,
-        "total": 1180,
-        "score": 2360
+        "news": 1187,
+        "total": 1187,
+        "score": 2374
       },
       {
         "ticker": "NOW",
         "display_name": "NOW",
         "reddit": 0,
         "youtube": 0,
-        "news": 789,
-        "total": 789,
-        "score": 1578
+        "news": 785,
+        "total": 785,
+        "score": 1570
       },
       {
         "ticker": "MU",
         "display_name": "MU",
         "reddit": 0,
         "youtube": 0,
-        "news": 700,
-        "total": 700,
-        "score": 1400
+        "news": 762,
+        "total": 762,
+        "score": 1524
       }
     ]
   },
   "data_quality": {
-    "status": "ok",
-    "checked_at": "2026-12-02T18:19:01.226530Z",
-    "summary": "All checks passed",
-    "issues": []
+    "status": "warning",
+    "checked_at": "2026-12-03T22:10:06.414214Z",
+    "summary": "1 warning(s), 0 errors",
+    "issues": [
+      {
+        "level": "warning",
+        "check": "missing_tickers",
+        "ticker": null,
+        "detail": "1 ticker(s) missing from fetch: CIEN"
+      }
+    ]
   }
 }
