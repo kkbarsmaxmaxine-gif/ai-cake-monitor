@@ -1,5 +1,5 @@
 # AI 五層蛋糕 監控日報 — 20261224
-> 產生時間: 2026-12-25 03:13 | S&P500 +0.71% | NASDAQ +0.63% | 🟢 VIX 14.8 (-5.5%) [平靜]
+> 產生時間: 2026-12-26 03:09 | S&P500 +0.71% | NASDAQ +0.63% | 🟢 VIX 14.8 (-5.5%) [平靜]
 
 ---
 
@@ -10,11 +10,11 @@
 | # | 蛋糕層 | 均漲跌 | 趨勢 | 最強個股 | 最弱個股 | Vol倍率 |
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 🤖 Model / Software | **+1.43%** | `██████░░░░` | NOW (+2.79%) | PLTR (+0.16%) | 0.33x |
-| 2 | 🦾 Industrial Robotics | **+1.23%** | `██████░░░░` | Yaskawa (+3.04%) | TSLA (-0.13%) | 0.19x |
+| 2 | 🦾 Industrial Robotics | **+1.16%** | `██████░░░░` | Yaskawa (+3.04%) | TSLA (-0.13%) | 0.35x |
 | 3 | 📱 Consumer Electronics | **+0.93%** | `██████░░░░` | Netflix (+1.30%) | AMZN (+0.35%) | 0.30x |
 | 4 | 🤖 Humanoid / AI Robots | **+0.44%** | `█████░░░░░` | UiPath (+3.23%) | Teradyne (-2.67%) | 0.31x |
 | 5 | ⚡ Energy / Power Generation | **+0.23%** | `█████░░░░░` | NRG Energy (+0.61%) | CEG (-0.36%) | 0.27x |
-| 6 | 🔌 Power Grid / Infra | **-0.02%** | `█████░░░░░` | Quanta Services (+0.45%) | Vertiv (-0.76%) | 0.24x |
+| 6 | 🔌 Power Grid / Infra | **-0.07%** | `█████░░░░░` | Quanta Services (+0.45%) | Vertiv (-0.76%) | 0.29x |
 | 7 | 💾 HBM / Memory | **-0.35%** | `█████░░░░░` | Samsung (+1.60%) | MU (-1.41%) | 0.48x |
 | 8 | 🔲 CPU / SoC | **-0.38%** | `█████░░░░░` | Microchip (+0.67%) | INTC (-1.60%) | 0.34x |
 | 9 | 🧠 GPU / ASIC | **-0.59%** | `████░░░░░░` | NVDA (+0.72%) | ASML (-1.50%) | 0.35x |
@@ -35,10 +35,11 @@
 | ⚡ Energy / Power Generation | 🥉 | **NEE** | +0.50% | +0.27% | 0.31x |
 | ⚡ Energy / Power Generation |   4 | **GE Vernova** | -0.13% | -0.36% | 0.29x |
 | ⚡ Energy / Power Generation |   5 | **CEG** | -0.36% | -0.59% | 0.21x |
-| 🔌 Power Grid / Infra | 🥇 | **Quanta Services** | +0.45% | +0.47% | 0.25x |
-| 🔌 Power Grid / Infra | 🥈 | **Hubbell** | +0.40% | +0.42% | 0.25x |
-| 🔌 Power Grid / Infra | 🥉 | **Eaton** | -0.18% | -0.16% | 0.20x |
-| 🔌 Power Grid / Infra |   4 | **Vertiv** | -0.76% | -0.74% | 0.25x |
+| 🔌 Power Grid / Infra | 🥇 | **Quanta Services** | +0.45% | +0.52% | 0.25x |
+| 🔌 Power Grid / Infra | 🥈 | **Hubbell** | +0.40% | +0.47% | 0.25x |
+| 🔌 Power Grid / Infra | 🥉 | **Eaton** | -0.18% | -0.11% | 0.20x |
+| 🔌 Power Grid / Infra |   4 | **EMCOR** | -0.27% | -0.20% | 0.51x |
+| 🔌 Power Grid / Infra |   5 | **Vertiv** | -0.76% | -0.69% | 0.25x |
 | 🧠 GPU / ASIC | 🥇 | **NVDA** | +0.72% | +1.31% | 0.41x |
 | 🧠 GPU / ASIC | 🥈 | **AVGO** | -0.32% | +0.27% | 0.23x |
 | 🧠 GPU / ASIC | 🥉 | **TSM** | -0.50% | +0.09% | 0.34x |
@@ -64,11 +65,11 @@
 | 🤖 Model / Software | 🥉 | **MSFT** | +1.40% | -0.03% | 0.23x |
 | 🤖 Model / Software |   4 | **META** | +0.91% | -0.52% | 0.38x |
 | 🤖 Model / Software |   5 | **PLTR** | +0.16% | -1.27% | 0.32x |
-| 🦾 Industrial Robotics | 🥇 | **Yaskawa** | +3.04% | +1.81% | 0.12x |
-| 🦾 Industrial Robotics | 🥈 | **FANUC** | +2.38% | +1.15% | 0.11x |
-| 🦾 Industrial Robotics | 🥉 | **ABB** | +0.50% | -0.73% | 0.05x |
-| 🦾 Industrial Robotics |   4 | **Rockwell** | +0.36% | -0.87% | 0.22x |
-| 🦾 Industrial Robotics |   5 | **TSLA** | -0.13% | -1.36% | 0.46x |
+| 🦾 Industrial Robotics | 🥇 | **Yaskawa** | +3.04% | +1.88% | 0.12x |
+| 🦾 Industrial Robotics | 🥈 | **FANUC** | +2.12% | +0.96% | 0.57x |
+| 🦾 Industrial Robotics | 🥉 | **ABB** | +0.39% | -0.77% | 0.38x |
+| 🦾 Industrial Robotics |   4 | **Rockwell** | +0.36% | -0.80% | 0.22x |
+| 🦾 Industrial Robotics |   5 | **TSLA** | -0.13% | -1.29% | 0.46x |
 | 🤖 Humanoid / AI Robots | 🥇 | **UiPath** | +3.23% | +2.79% | 0.42x |
 | 🤖 Humanoid / AI Robots | 🥈 | **Honeywell** | +1.15% | +0.71% | 0.25x |
 | 🤖 Humanoid / AI Robots | 🥉 | **Intuitive Surgical** | +0.52% | +0.08% | 0.25x |
@@ -117,11 +118,11 @@
 | 層 | 均漲跌 | vs S&P | 方向 |
 | --- | --- | --- | --- |
 | 🤖 Model / Software | +1.43% | +0.72% | ↑ 跑贏 |
-| 🦾 Industrial Robotics | +1.23% | +0.52% | ↑ 跑贏 |
+| 🦾 Industrial Robotics | +1.16% | +0.45% | ↑ 跑贏 |
 | 📱 Consumer Electronics | +0.93% | +0.22% | → 持平 |
 | 🤖 Humanoid / AI Robots | +0.44% | -0.27% | → 持平 |
 | ⚡ Energy / Power Generation | +0.23% | -0.48% | ↓ 跑輸 |
-| 🔌 Power Grid / Infra | -0.02% | -0.73% | ↓ 跑輸 |
+| 🔌 Power Grid / Infra | -0.07% | -0.78% | ↓ 跑輸 |
 | 💾 HBM / Memory | -0.35% | -1.06% | ↓ 跑輸 |
 | 🔲 CPU / SoC | -0.38% | -1.09% | ↓ 跑輸 |
 | 🧠 GPU / ASIC | -0.59% | -1.30% | ↓ 跑輸 |
@@ -134,9 +135,9 @@
 | 個股 | 層 | 今日% | 相對強弱 | Rebound | Vol倍率 |
 | --- | --- | --- | --- | --- | --- |
 | 🟢 UiPath | 🤖 Humanoid / AI Robots | +3.23% | +2.79% | 0.982 | 0.42x |
-| 🟢 Yaskawa | 🦾 Industrial Robotics | +3.04% | +1.81% | 1.000 | 0.12x |
+| 🟢 Yaskawa | 🦾 Industrial Robotics | +3.04% | +1.88% | 1.000 | 0.12x |
 | 🟢 NOW | 🤖 Model / Software | +2.79% | +1.36% | 0.949 | 0.34x |
-| 🟢 FANUC | 🦾 Industrial Robotics | +2.38% | +1.15% | 0.400 | 0.11x |
+| 🟢 FANUC | 🦾 Industrial Robotics | +2.12% | +0.96% | 0.400 | 0.57x |
 | 🟢 CRM | 🤖 Model / Software | +1.87% | +0.44% | 0.764 | 0.38x |
 | 🟢 Samsung | 💾 HBM / Memory | +1.60% | +1.95% | 0.618 | 0.70x |
 | 🟢 MSFT | 🤖 Model / Software | +1.40% | -0.03% | 0.993 | 0.23x |
@@ -152,26 +153,27 @@
 | 🟢 NRG Energy | ⚡ Energy / Power Generation | +0.61% | +0.38% | 0.825 | 0.30x |
 | 🟢 VST | ⚡ Energy / Power Generation | +0.55% | +0.32% | 0.697 | 0.22x |
 | 🟢 Intuitive Surgical | 🤖 Humanoid / AI Robots | +0.52% | +0.08% | 0.669 | 0.25x |
-| 🟢 ABB | 🦾 Industrial Robotics | +0.50% | -0.73% | 0.717 | 0.05x |
 | 🟢 NEE | ⚡ Energy / Power Generation | +0.50% | +0.27% | 0.921 | 0.31x |
-| 🟢 Quanta Services | 🔌 Power Grid / Infra | +0.45% | +0.47% | 0.639 | 0.25x |
+| 🟢 Quanta Services | 🔌 Power Grid / Infra | +0.45% | +0.52% | 0.639 | 0.25x |
 | 🟢 QCOM | 🔲 CPU / SoC | +0.41% | +0.79% | 0.610 | 0.27x |
-| 🟢 Hubbell | 🔌 Power Grid / Infra | +0.40% | +0.42% | 0.730 | 0.25x |
-| 🟢 Rockwell | 🦾 Industrial Robotics | +0.36% | -0.87% | 0.668 | 0.22x |
+| 🟢 Hubbell | 🔌 Power Grid / Infra | +0.40% | +0.47% | 0.730 | 0.25x |
+| 🟢 ABB | 🦾 Industrial Robotics | +0.39% | -0.77% | 0.717 | 0.38x |
+| 🟢 Rockwell | 🦾 Industrial Robotics | +0.36% | -0.80% | 0.668 | 0.22x |
 | 🟢 AMZN | 📱 Consumer Electronics | +0.35% | -0.58% | 0.475 | 0.29x |
 | 🟢 PLTR | 🤖 Model / Software | +0.16% | -1.27% | 0.460 | 0.32x |
 | 🟢 Globalstar | 🛰️ Satellite / LEO | +0.15% | +1.95% | 0.513 | 0.22x |
 | 🟢 MediaTek | 🔲 CPU / SoC | +0.14% | +0.52% | 0.037 | 0.55x |
 | 🟢 SKHynix | 💾 HBM / Memory | +0.08% | +0.43% | 0.189 | 0.73x |
 | 🔴 Emerson | 🤖 Humanoid / AI Robots | -0.01% | -0.45% | 0.697 | 0.26x |
+| 🔴 TSLA | 🦾 Industrial Robotics | -0.13% | -1.29% | 0.058 | 0.46x |
 | 🔴 GE Vernova | ⚡ Energy / Power Generation | -0.13% | -0.36% | 0.431 | 0.29x |
-| 🔴 TSLA | 🦾 Industrial Robotics | -0.13% | -1.36% | 0.058 | 0.46x |
-| 🔴 Eaton | 🔌 Power Grid / Infra | -0.18% | -0.16% | 0.554 | 0.20x |
+| 🔴 Eaton | 🔌 Power Grid / Infra | -0.18% | -0.11% | 0.554 | 0.20x |
+| 🔴 EMCOR | 🔌 Power Grid / Infra | -0.27% | -0.20% | 0.617 | 0.51x |
 | 🔴 Intuitive Machines | 🛰️ Satellite / LEO | -0.30% | +1.50% | 0.617 | 0.43x |
 | 🔴 AVGO | 🧠 GPU / ASIC | -0.32% | +0.27% | 0.418 | 0.23x |
 | 🔴 CEG | ⚡ Energy / Power Generation | -0.36% | -0.59% | 0.186 | 0.21x |
 | 🔴 TSM | 🧠 GPU / ASIC | -0.50% | +0.09% | 0.120 | 0.34x |
-| 🔴 Vertiv | 🔌 Power Grid / Infra | -0.76% | -0.74% | 0.436 | 0.25x |
+| 🔴 Vertiv | 🔌 Power Grid / Infra | -0.76% | -0.69% | 0.436 | 0.25x |
 | 🔴 Western Digital | 💾 HBM / Memory | -0.79% | -0.44% | 0.312 | 0.35x |
 | 🔴 Lam Research | 💾 HBM / Memory | -1.23% | -0.88% | 0.426 | 0.26x |
 | 🔴 AMD | 🧠 GPU / ASIC | -1.34% | -0.75% | 0.218 | 0.36x |
@@ -189,4 +191,4 @@
 | 🔴 Viasat | 🛰️ Satellite / LEO | -4.63% | -2.83% | 0.033 | 0.42x |
 
 ---
-_監控個股數: **54** | 本報告純屬量化監控輸出，不構成投資建議_
+_監控個股數: **55** | 本報告純屬量化監控輸出，不構成投資建議_
