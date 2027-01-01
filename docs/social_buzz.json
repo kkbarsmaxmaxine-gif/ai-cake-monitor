@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:27:03.718678Z",
+  "updated_at": "2027-01-01T20:42:52.631972Z",
   "sources": [
     "youtube",
     "news"
@@ -8,10 +8,10 @@
     "CEG": {
       "display_name": "CEG",
       "reddit": 0,
-      "youtube": 19,
+      "youtube": 17,
       "news": 1,
-      "total": 20,
-      "score": 59
+      "total": 18,
+      "score": 53
     },
     "VST": {
       "display_name": "VST",
@@ -24,66 +24,66 @@
     "GEV": {
       "display_name": "GE Vernova",
       "reddit": 0,
-      "youtube": 37,
+      "youtube": 50,
       "news": 26,
-      "total": 63,
-      "score": 163
+      "total": 76,
+      "score": 202
     },
     "NEE": {
       "display_name": "NEE",
       "reddit": 0,
       "youtube": 50,
-      "news": 100,
-      "total": 150,
-      "score": 350
+      "news": 114,
+      "total": 164,
+      "score": 378
     },
     "NRG": {
       "display_name": "NRG Energy",
+      "reddit": 0,
+      "youtube": 22,
+      "news": 0,
+      "total": 22,
+      "score": 66
+    },
+    "ETN": {
+      "display_name": "Eaton",
+      "reddit": 0,
+      "youtube": 50,
+      "news": 61,
+      "total": 111,
+      "score": 272
+    },
+    "HUBB": {
+      "display_name": "Hubbell",
+      "reddit": 0,
+      "youtube": 39,
+      "news": 0,
+      "total": 39,
+      "score": 117
+    },
+    "VRT": {
+      "display_name": "Vertiv",
       "reddit": 0,
       "youtube": 50,
       "news": 0,
       "total": 50,
       "score": 150
     },
-    "ETN": {
-      "display_name": "Eaton",
-      "reddit": 0,
-      "youtube": 50,
-      "news": 65,
-      "total": 115,
-      "score": 280
-    },
-    "HUBB": {
-      "display_name": "Hubbell",
-      "reddit": 0,
-      "youtube": 34,
-      "news": 0,
-      "total": 34,
-      "score": 102
-    },
-    "VRT": {
-      "display_name": "Vertiv",
-      "reddit": 0,
-      "youtube": 49,
-      "news": 0,
-      "total": 49,
-      "score": 147
-    },
     "PWR": {
       "display_name": "Quanta Services",
       "reddit": 0,
-      "youtube": 9,
+      "youtube": 11,
       "news": 0,
-      "total": 9,
-      "score": 27
+      "total": 11,
+      "score": 33
     },
     "EME": {
       "display_name": "EMCOR",
       "reddit": 0,
       "youtube": 50,
-      "news": 1785,
-      "total": 1835,
-      "score": 3720
+      "news": 1790,
+      "total": 1840,
+      "score": 3730
     },
     "NVDA": {
       "display_name": "NVDA",
@@ -113,25 +113,25 @@
       "display_name": "ASML",
       "reddit": 0,
       "youtube": 50,
-      "news": 20,
-      "total": 70,
-      "score": 190
+      "news": 30,
+      "total": 80,
+      "score": 210
     },
     "AMD": {
       "display_name": "AMD",
       "reddit": 0,
       "youtube": 50,
-      "news": 47,
-      "total": 97,
-      "score": 244
+      "news": 65,
+      "total": 115,
+      "score": 280
     },
     "MU": {
       "display_name": "MU",
       "reddit": 0,
       "youtube": 50,
-      "news": 680,
-      "total": 730,
-      "score": 1510
+      "news": 685,
+      "total": 735,
+      "score": 1520
     },
     "000660.KS": {
       "display_name": "SKHynix",
@@ -145,33 +145,33 @@
       "display_name": "Samsung",
       "reddit": 0,
       "youtube": 50,
-      "news": 64,
-      "total": 114,
-      "score": 278
+      "news": 37,
+      "total": 87,
+      "score": 224
     },
     "WDC": {
       "display_name": "Western Digital",
       "reddit": 0,
-      "youtube": 33,
+      "youtube": 34,
       "news": 20,
-      "total": 53,
-      "score": 139
+      "total": 54,
+      "score": 142
     },
     "LRCX": {
       "display_name": "Lam Research",
       "reddit": 0,
-      "youtube": 50,
+      "youtube": 20,
       "news": 0,
-      "total": 50,
-      "score": 150
+      "total": 20,
+      "score": 60
     },
     "ARM": {
       "display_name": "ARM",
       "reddit": 0,
       "youtube": 50,
-      "news": 84,
-      "total": 134,
-      "score": 318
+      "news": 70,
+      "total": 120,
+      "score": 290
     },
     "INTC": {
       "display_name": "INTC",
@@ -184,10 +184,10 @@
     "QCOM": {
       "display_name": "QCOM",
       "reddit": 0,
-      "youtube": 15,
+      "youtube": 16,
       "news": 0,
-      "total": 15,
-      "score": 45
+      "total": 16,
+      "score": 48
     },
     "2454.TW": {
       "display_name": "MediaTek",
@@ -200,26 +200,26 @@
     "MCHP": {
       "display_name": "Microchip",
       "reddit": 0,
-      "youtube": 29,
+      "youtube": 37,
       "news": 1,
-      "total": 30,
-      "score": 89
+      "total": 38,
+      "score": 113
     },
     "MRVL": {
       "display_name": "MRVL",
       "reddit": 0,
-      "youtube": 23,
+      "youtube": 24,
       "news": 0,
-      "total": 23,
-      "score": 69
+      "total": 24,
+      "score": 72
     },
     "ANET": {
       "display_name": "ANET",
       "reddit": 0,
-      "youtube": 11,
+      "youtube": 17,
       "news": 7,
-      "total": 18,
-      "score": 47
+      "total": 24,
+      "score": 65
     },
     "LITE": {
       "display_name": "LITE",
@@ -232,26 +232,26 @@
     "COHR": {
       "display_name": "COHR",
       "reddit": 0,
-      "youtube": 17,
+      "youtube": 11,
       "news": 0,
-      "total": 17,
-      "score": 51
+      "total": 11,
+      "score": 33
     },
     "CIEN": {
       "display_name": "Ciena",
       "reddit": 0,
       "youtube": 50,
-      "news": 184,
-      "total": 234,
-      "score": 518
+      "news": 182,
+      "total": 232,
+      "score": 514
     },
     "NOW": {
       "display_name": "NOW",
       "reddit": 0,
       "youtube": 50,
-      "news": 798,
-      "total": 848,
-      "score": 1746
+      "news": 796,
+      "total": 846,
+      "score": 1742
     },
     "PLTR": {
       "display_name": "PLTR",
@@ -281,33 +281,33 @@
       "display_name": "META",
       "reddit": 0,
       "youtube": 50,
-      "news": 226,
-      "total": 276,
-      "score": 602
+      "news": 223,
+      "total": 273,
+      "score": 596
     },
     "FANUY": {
       "display_name": "FANUC",
       "reddit": 0,
-      "youtube": 23,
+      "youtube": 14,
       "news": 0,
-      "total": 23,
-      "score": 69
+      "total": 14,
+      "score": 42
     },
     "YASKY": {
       "display_name": "Yaskawa",
       "reddit": 0,
-      "youtube": 8,
+      "youtube": 1,
       "news": 0,
-      "total": 8,
-      "score": 24
+      "total": 1,
+      "score": 3
     },
     "ABBNY": {
       "display_name": "ABB",
       "reddit": 0,
       "youtube": 50,
-      "news": 34,
-      "total": 84,
-      "score": 218
+      "news": 33,
+      "total": 83,
+      "score": 216
     },
     "ROK": {
       "display_name": "Rockwell",
@@ -328,82 +328,82 @@
     "ISRG": {
       "display_name": "Intuitive Surgical",
       "reddit": 0,
-      "youtube": 9,
+      "youtube": 15,
       "news": 0,
-      "total": 9,
-      "score": 27
+      "total": 15,
+      "score": 45
     },
     "PATH": {
       "display_name": "UiPath",
       "reddit": 0,
       "youtube": 50,
-      "news": 1174,
-      "total": 1224,
-      "score": 2498
+      "news": 1176,
+      "total": 1226,
+      "score": 2502
     },
     "HON": {
       "display_name": "Honeywell",
       "reddit": 0,
       "youtube": 50,
-      "news": 248,
-      "total": 298,
-      "score": 646
+      "news": 245,
+      "total": 295,
+      "score": 640
     },
     "EMR": {
       "display_name": "Emerson",
       "reddit": 0,
-      "youtube": 27,
+      "youtube": 36,
       "news": 1,
-      "total": 28,
-      "score": 83
+      "total": 37,
+      "score": 110
     },
     "TER": {
       "display_name": "Teradyne",
       "reddit": 0,
       "youtube": 50,
-      "news": 6735,
-      "total": 6785,
-      "score": 13620
+      "news": 6788,
+      "total": 6838,
+      "score": 13726
     },
     "ASTS": {
       "display_name": "AST SpaceMobile",
       "reddit": 0,
-      "youtube": 36,
+      "youtube": 23,
       "news": 14,
-      "total": 50,
-      "score": 136
+      "total": 37,
+      "score": 97
     },
     "RKLB": {
       "display_name": "Rocket Lab",
       "reddit": 0,
-      "youtube": 39,
+      "youtube": 28,
       "news": 0,
-      "total": 39,
-      "score": 117
+      "total": 28,
+      "score": 84
     },
     "LUNR": {
       "display_name": "Intuitive Machines",
       "reddit": 0,
-      "youtube": 12,
+      "youtube": 9,
       "news": 0,
-      "total": 12,
-      "score": 36
+      "total": 9,
+      "score": 27
     },
     "VSAT": {
       "display_name": "Viasat",
       "reddit": 0,
-      "youtube": 12,
+      "youtube": 8,
       "news": 0,
-      "total": 12,
-      "score": 36
+      "total": 8,
+      "score": 24
     },
     "GSAT": {
       "display_name": "Globalstar",
       "reddit": 0,
-      "youtube": 10,
+      "youtube": 17,
       "news": 0,
-      "total": 10,
-      "score": 30
+      "total": 17,
+      "score": 51
     },
     "AAPL": {
       "display_name": "AAPL",
@@ -425,9 +425,9 @@
       "display_name": "Alphabet",
       "reddit": 0,
       "youtube": 50,
-      "news": 297,
-      "total": 347,
-      "score": 744
+      "news": 299,
+      "total": 349,
+      "score": 748
     },
     "NFLX": {
       "display_name": "Netflix",
@@ -448,70 +448,70 @@
   },
   "by_layer": {
     "energy": {
-      "total": 338,
-      "score": 882,
+      "total": 335,
+      "score": 859,
       "top_ticker": "NEE",
-      "top_score": 350
+      "top_score": 378
     },
     "power_grid": {
-      "total": 2042,
-      "score": 4276,
+      "total": 2051,
+      "score": 4302,
       "top_ticker": "EMCOR",
-      "top_score": 3720
+      "top_score": 3730
     },
     "chip_core": {
-      "total": 361,
-      "score": 972,
+      "total": 389,
+      "score": 1028,
       "top_ticker": "AMD",
-      "top_score": 244
+      "top_score": 280
     },
     "chip_memory": {
-      "total": 997,
-      "score": 2227,
+      "total": 946,
+      "score": 2096,
       "top_ticker": "MU",
-      "top_score": 1510
+      "top_score": 1520
     },
     "chip_cpu": {
-      "total": 285,
-      "score": 764,
+      "total": 280,
+      "score": 763,
       "top_ticker": "ARM",
-      "top_score": 318
+      "top_score": 290
     },
     "infra_cpo": {
-      "total": 461,
-      "score": 1073,
+      "total": 460,
+      "score": 1072,
       "top_ticker": "Ciena",
-      "top_score": 518
+      "top_score": 514
     },
     "model_software": {
-      "total": 1274,
-      "score": 2798,
+      "total": 1269,
+      "score": 2788,
       "top_ticker": "NOW",
-      "top_score": 1746
+      "top_score": 1742
     },
     "application_robotics": {
-      "total": 590,
-      "score": 1361,
+      "total": 573,
+      "score": 1311,
       "top_ticker": "Rockwell",
       "top_score": 900
     },
     "humanoid_robotics": {
-      "total": 8344,
-      "score": 16874,
+      "total": 8411,
+      "score": 17023,
       "top_ticker": "Teradyne",
-      "top_score": 13620
+      "top_score": 13726
     },
     "satellite": {
-      "total": 123,
-      "score": 355,
+      "total": 99,
+      "score": 283,
       "top_ticker": "AST SpaceMobile",
-      "top_score": 136
+      "top_score": 97
     },
     "consumer": {
-      "total": 574,
-      "score": 1398,
+      "total": 576,
+      "score": 1402,
       "top_ticker": "Alphabet",
-      "top_score": 744
+      "top_score": 748
     }
   },
   "top5": [
@@ -520,45 +520,45 @@
       "display_name": "Teradyne",
       "reddit": 0,
       "youtube": 50,
-      "news": 6735,
-      "total": 6785,
-      "score": 13620
+      "news": 6788,
+      "total": 6838,
+      "score": 13726
     },
     {
       "ticker": "EME",
       "display_name": "EMCOR",
       "reddit": 0,
       "youtube": 50,
-      "news": 1785,
-      "total": 1835,
-      "score": 3720
+      "news": 1790,
+      "total": 1840,
+      "score": 3730
     },
     {
       "ticker": "PATH",
       "display_name": "UiPath",
       "reddit": 0,
       "youtube": 50,
-      "news": 1174,
-      "total": 1224,
-      "score": 2498
+      "news": 1176,
+      "total": 1226,
+      "score": 2502
     },
     {
       "ticker": "NOW",
       "display_name": "NOW",
       "reddit": 0,
       "youtube": 50,
-      "news": 798,
-      "total": 848,
-      "score": 1746
+      "news": 796,
+      "total": 846,
+      "score": 1742
     },
     {
       "ticker": "MU",
       "display_name": "MU",
       "reddit": 0,
       "youtube": 50,
-      "news": 680,
-      "total": 730,
-      "score": 1510
+      "news": 685,
+      "total": 735,
+      "score": 1520
     }
   ]
 }
