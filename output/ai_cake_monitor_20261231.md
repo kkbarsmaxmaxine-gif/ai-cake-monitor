@@ -1,5 +1,5 @@
 # AI 五層蛋糕 監控日報 — 20261231
-> 產生時間: 2027-01-01 03:52 | S&P500 -0.90% | NASDAQ -0.96% | 🔴 VIX 17.7 (+5.2%) [平靜]
+> 產生時間: 2027-01-02 03:32 | S&P500 N/A | NASDAQ -0.96% | 🔴 VIX 17.7 (+5.2%) [平靜]
 
 ---
 
@@ -11,7 +11,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 1 | 🤖 Model / Software | **-0.40%** | `█████░░░░░` | NOW (+0.75%) | PLTR (-1.12%) | 1.27x |
 | 2 | 📱 Consumer Electronics | **-0.77%** | `████░░░░░░` | Netflix (+0.10%) | Shopify (-2.24%) | 1.10x |
-| 3 | 🦾 Industrial Robotics | **-0.86%** | `████░░░░░░` | TSLA (+0.63%) | Rockwell (-1.83%) | 0.60x |
+| 3 | 🦾 Industrial Robotics | **-0.89%** | `████░░░░░░` | TSLA (+0.63%) | Rockwell (-1.83%) | 1.13x |
 | 4 | 🧠 GPU / ASIC | **-1.23%** | `████░░░░░░` | TSM (-0.67%) | AVGO (-1.74%) | 0.96x |
 | 5 | 🔲 CPU / SoC | **-1.23%** | `████░░░░░░` | MediaTek (+0.54%) | ARM (-2.19%) | 0.95x |
 | 6 | 🤖 Humanoid / AI Robots | **-1.26%** | `████░░░░░░` | Intuitive Surgical (+0.16%) | Honeywell (-2.55%) | 1.03x |
@@ -65,11 +65,11 @@
 | 🤖 Model / Software | 🥉 | **META** | -0.29% | +0.11% | 1.69x |
 | 🤖 Model / Software |   4 | **MSFT** | -1.05% | -0.65% | 1.26x |
 | 🤖 Model / Software |   5 | **PLTR** | -1.12% | -0.72% | 1.05x |
-| 🦾 Industrial Robotics | 🥇 | **TSLA** | +0.63% | +1.49% | 1.31x |
-| 🦾 Industrial Robotics | 🥈 | **FANUC** | -0.94% | -0.08% | 0.18x |
-| 🦾 Industrial Robotics | 🥉 | **ABB** | -1.00% | -0.14% | 0.07x |
-| 🦾 Industrial Robotics |   4 | **Yaskawa** | -1.17% | -0.31% | 0.35x |
-| 🦾 Industrial Robotics |   5 | **Rockwell** | -1.83% | -0.97% | 1.09x |
+| 🦾 Industrial Robotics | 🥇 | **TSLA** | +0.63% | +1.52% | 1.31x |
+| 🦾 Industrial Robotics | 🥈 | **FANUC** | -0.94% | -0.05% | 0.99x |
+| 🦾 Industrial Robotics | 🥉 | **ABB** | -1.13% | -0.24% | 0.78x |
+| 🦾 Industrial Robotics |   4 | **Yaskawa** | -1.17% | -0.28% | 1.50x |
+| 🦾 Industrial Robotics |   5 | **Rockwell** | -1.83% | -0.94% | 1.09x |
 | 🤖 Humanoid / AI Robots | 🥇 | **Intuitive Surgical** | +0.16% | +1.42% | 1.02x |
 | 🤖 Humanoid / AI Robots | 🥈 | **Teradyne** | -0.89% | +0.37% | 0.98x |
 | 🤖 Humanoid / AI Robots | 🥉 | **UiPath** | -0.98% | +0.28% | 0.96x |
@@ -113,21 +113,6 @@
 
 > 🚨 **防禦模式** — 全層普跌，觀察現金/防禦類輪動
 
-### 各層 vs S&P500
-
-| 層 | 均漲跌 | vs S&P | 方向 |
-| --- | --- | --- | --- |
-| 🤖 Model / Software | -0.40% | +0.50% | ↑ 跑贏 |
-| 📱 Consumer Electronics | -0.77% | +0.13% | → 持平 |
-| 🦾 Industrial Robotics | -0.86% | +0.04% | → 持平 |
-| 🧠 GPU / ASIC | -1.23% | -0.33% | ↓ 跑輸 |
-| 🔲 CPU / SoC | -1.23% | -0.33% | ↓ 跑輸 |
-| 🤖 Humanoid / AI Robots | -1.26% | -0.36% | ↓ 跑輸 |
-| ⚡ Energy / Power Generation | -1.63% | -0.73% | ↓ 跑輸 |
-| 🛰️ Satellite / LEO | -1.72% | -0.82% | ↓ 跑輸 |
-| 🔌 Power Grid / Infra | -2.09% | -1.19% | ↓ 跑輸 |
-| 🔌 Networking / CPO | -2.16% | -1.26% | ↓ 跑輸 |
-| 💾 HBM / Memory | -2.43% | -1.53% | ↓ 跑輸 |
 
 ---
 ## 全股票快照
@@ -135,7 +120,7 @@
 | 個股 | 層 | 今日% | 相對強弱 | Rebound | Vol倍率 |
 | --- | --- | --- | --- | --- | --- |
 | 🟢 NOW | 🤖 Model / Software | +0.75% | +1.15% | 0.971 | 1.44x |
-| 🟢 TSLA | 🦾 Industrial Robotics | +0.63% | +1.49% | 0.645 | 1.31x |
+| 🟢 TSLA | 🦾 Industrial Robotics | +0.63% | +1.52% | 0.645 | 1.31x |
 | 🟢 MediaTek | 🔲 CPU / SoC | +0.54% | +1.77% | 0.800 | 0.68x |
 | 🟢 Intuitive Surgical | 🤖 Humanoid / AI Robots | +0.16% | +1.42% | 0.915 | 1.02x |
 | 🟢 Netflix | 📱 Consumer Electronics | +0.10% | +0.87% | 0.915 | 0.96x |
@@ -147,18 +132,18 @@
 | 🔴 TSM | 🧠 GPU / ASIC | -0.67% | +0.56% | 0.406 | 1.03x |
 | 🔴 AAPL | 📱 Consumer Electronics | -0.78% | -0.01% | 0.340 | 1.21x |
 | 🔴 Teradyne | 🤖 Humanoid / AI Robots | -0.89% | +0.37% | 0.428 | 0.98x |
-| 🔴 FANUC | 🦾 Industrial Robotics | -0.94% | -0.08% | 0.349 | 0.18x |
+| 🔴 FANUC | 🦾 Industrial Robotics | -0.94% | -0.05% | 0.349 | 0.99x |
 | 🔴 UiPath | 🤖 Humanoid / AI Robots | -0.98% | +0.28% | 0.696 | 0.96x |
 | 🔴 ASML | 🧠 GPU / ASIC | -0.98% | +0.25% | 0.433 | 0.64x |
-| 🔴 ABB | 🦾 Industrial Robotics | -1.00% | -0.14% | 0.406 | 0.07x |
 | 🔴 MSFT | 🤖 Model / Software | -1.05% | -0.65% | 0.417 | 1.26x |
 | 🔴 NEE | ⚡ Energy / Power Generation | -1.05% | +0.58% | 0.229 | 1.52x |
 | 🔴 PLTR | 🤖 Model / Software | -1.12% | -0.72% | 0.409 | 1.05x |
-| 🔴 Yaskawa | 🦾 Industrial Robotics | -1.17% | -0.31% | 0.444 | 0.35x |
+| 🔴 ABB | 🦾 Industrial Robotics | -1.13% | -0.24% | 0.406 | 0.78x |
+| 🔴 Yaskawa | 🦾 Industrial Robotics | -1.17% | -0.28% | 0.444 | 1.50x |
 | 🔴 GE Vernova | ⚡ Energy / Power Generation | -1.28% | +0.35% | 0.465 | 1.01x |
 | 🔴 QCOM | 🔲 CPU / SoC | -1.31% | -0.08% | 0.451 | 1.21x |
 | 🔴 Microchip | 🔲 CPU / SoC | -1.31% | -0.08% | 0.444 | 0.91x |
-| 🔴 NVDA | 🧠 GPU / ASIC | -1.33% | -0.10% | 0.319 | 0.93x |
+| 🔴 NVDA | 🧠 GPU / ASIC | -1.33% | -0.10% | 0.341 | 0.93x |
 | 🔴 CEG | ⚡ Energy / Power Generation | -1.40% | +0.23% | 0.180 | 0.78x |
 | 🔴 AMD | 🧠 GPU / ASIC | -1.41% | -0.18% | 0.489 | 1.24x |
 | 🔴 AST SpaceMobile | 🛰️ Satellite / LEO | -1.43% | +0.29% | 0.521 | 0.76x |
@@ -167,7 +152,7 @@
 | 🔴 AVGO | 🧠 GPU / ASIC | -1.74% | -0.51% | 0.221 | 0.96x |
 | 🔴 NRG Energy | ⚡ Energy / Power Generation | -1.75% | -0.12% | 0.131 | 1.00x |
 | 🔴 EMCOR | 🔌 Power Grid / Infra | -1.81% | +0.28% | 0.231 | 1.04x |
-| 🔴 Rockwell | 🦾 Industrial Robotics | -1.83% | -0.97% | 0.214 | 1.09x |
+| 🔴 Rockwell | 🦾 Industrial Robotics | -1.83% | -0.94% | 0.214 | 1.09x |
 | 🔴 INTC | 🔲 CPU / SoC | -1.86% | -0.63% | 0.364 | 0.99x |
 | 🔴 Viasat | 🛰️ Satellite / LEO | -1.89% | -0.17% | 0.556 | 1.41x |
 | 🔴 Western Digital | 💾 HBM / Memory | -1.92% | +0.51% | 0.166 | 1.20x |
@@ -177,7 +162,7 @@
 | 🔴 COHR | 🔌 Networking / CPO | -2.07% | +0.09% | 0.204 | 0.88x |
 | 🔴 ARM | 🔲 CPU / SoC | -2.19% | -0.96% | 0.371 | 0.95x |
 | 🔴 Shopify | 📱 Consumer Electronics | -2.24% | -1.47% | 0.495 | 1.03x |
-| 🔴 ANET | 🔌 Networking / CPO | -2.24% | -0.08% | 0.249 | 1.01x |
+| 🔴 ANET | 🔌 Networking / CPO | -2.24% | -0.08% | 0.247 | 1.01x |
 | 🔴 LITE | 🔌 Networking / CPO | -2.41% | -0.25% | 0.247 | 1.16x |
 | 🔴 Vertiv | 🔌 Power Grid / Infra | -2.46% | -0.37% | 0.246 | 1.21x |
 | 🔴 Intuitive Machines | 🛰️ Satellite / LEO | -2.51% | -0.79% | 0.444 | 1.10x |
